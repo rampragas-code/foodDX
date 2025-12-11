@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand+Pre:wght@400..700&family=Quicksand:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand+Pre:wght@400..700&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: bold;
+    font-family: "Quicksand", sans-serif;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 1200px;
+    margin: auto;
+}
+
+.flex {
+    display: flex;
+
+}
+
+.justify-content {
+    justify-content: space-between;
+}
+
+.align-items {
+    align-items: center;
+}
+
+.gap {
+    gap: 20px;
+}
+
+.padding {
+    padding: 20px 0;
+}
+
+header h1 span {
+    color: orange;
+}
+
+nav a {
+    color: orange;
+    padding: 0px 15px;
+}
+
+.btn {
+    background: orange;
+    border: none;
+    padding: 10px;
+    color: white;
+}
+
+.banner-left {
+    width: 500px;
+}
+
+.counter {
+    background: orange;
+    color: white;
+    padding: 40px 0px;
+}
+
+.justify-content-around {
+    justify-content: space-around;
+}
+
+.banner {
+    position: relative;
+}
+
+.shape {
+    position: absolute;
+    top: -200px;
+    right: -30px;
+}
+
+.menu {
+    padding: 50px;
+}
+
+.background {
+    background: white;
+    color: black;
+    width: 900px;
+    height: 400px;
+}
+
+.bg {
+    background: orange;
+    color: black;
+
+}
+
+.black {
+    background: black;
+    color: white;
+    padding: 25px;
+}
+
+.padding-search {
+    padding: 10px;
+}
+
+.text-align {
+    text-align: center;
+}
